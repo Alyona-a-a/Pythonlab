@@ -1,6 +1,6 @@
 while True:
     vozrast = int(input("Введите ваш возраст (0 для выхода): "))
-    if vozrast == 0:
+    if vozrast == 0 or vozrast <= 18:
         break
     doxod = float(input("Введите ваш ежемесячный доход: "))
     kredit = float(input("Какую сумму кредита хотите взять: "))

@@ -3,7 +3,8 @@ def type_check(*types):
         def wrapper(*args):
             for i in range(len(args)):
                 if not isinstance(args[i], types[i]):
-                    raise TypeError("error type")
+                    print("error type")
+                    return
             result = func(*args)
             return result
         return wrapper
@@ -12,4 +13,6 @@ def type_check(*types):
 @type_check(int, int)
 def add(a, b):
     print(a + b)
+
 add(2, 3)
+add(2, "3")
