@@ -1,0 +1,6 @@
+,budget,popularity,revenue,runtime,vote_average
+budget,1.0,0.505,0.731,0.27,0.093
+popularity,0.505,1.0,0.645,0.226,0.274
+revenue,0.731,0.645,1.0,0.251,0.197
+runtime,0.27,0.226,0.251,1.0,0.374
+vote_average,0.093,0.274,0.197,0.374,1.0

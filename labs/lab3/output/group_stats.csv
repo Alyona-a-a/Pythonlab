@@ -1,0 +1,1169 @@
+genres,count,mean,median
+Adventure Fantasy Action Science Fiction,1,270000057.93,270000057.93
+Action Adventure Western,1,255000049.05,255000049.05
+Thriller Action Adventure Science Fiction,1,209000064.93,209000064.93
+Family Fantasy Adventure,1,200000078.53,200000078.53
+Action Family Fantasy,1,195000043.35,195000043.35
+Adventure Family Mystery Science Fiction,1,190000130.31,190000130.31
+Drama Action Crime Thriller,1,185000187.32,185000187.32
+Animation Adventure Comedy Family Action,1,185000125.11,185000125.11
+Fantasy Adventure Action Family Romance,1,180000110.62,180000110.62
+Science Fiction Fantasy Action Adventure,1,176000088.37,176000088.37
+Drama Comedy Animation Family,1,175000128.66,175000128.66
+Family Adventure Drama Fantasy,1,175000094.2,175000094.2
+Action Adventure Crime Fantasy Science Fiction,1,175000090.24,175000090.24
+Adventure Fantasy,3,175000067.0,180000042.99
+Animation Family Adventure Comedy,2,175000045.92,175000045.92
+Drama Action Adventure Fantasy,1,175000041.8,175000041.8
+Action Adventure Comedy Science Fiction Western,1,170000040.75,170000040.75
+Adventure Family Animation Action Comedy,1,165000203.73,165000203.73
+Adventure Animation Family Fantasy,1,165000047.32,165000047.32
+Comedy Adventure Fantasy Animation Family,1,165000044.04,165000044.04
+Action Thriller Science Fiction Mystery Adventure,1,160000167.58,160000167.58
+Adventure Action Drama Thriller,1,160000021.13,160000021.13
+Action Adventure Fantasy,10,156849068.04,185000067.32
+Science Fiction Action Thriller Adventure,1,155000202.04,155000202.04
+War History Action Adventure Drama,1,155000039.02,155000039.02
+Adventure Fantasy Family Mystery,1,150000078.14,150000078.14
+Adventure Fantasy Action Romance,1,150000062.17,150000062.17
+Fantasy Adventure Action Comedy Drama,1,150000035.58,150000035.58
+Fantasy Action Adventure Family Comedy,1,150000026.71,150000026.71
+Adventure Action Science Fiction Thriller,3,150000022.02,130000059.33
+Action Science Fiction Adventure,6,147500119.32,165000242.15
+Animation Family Adventure Science Fiction,2,147500043.86,147500043.86
+Fantasy Action Adventure Animation Comedy,1,145000100.21,145000100.21
+Western History War,1,145000010.66,145000010.66
+Action Fantasy Comedy,1,144000066.22,144000066.22
+Adventure Fantasy Family,6,141666763.89,127500094.83
+Science Fiction Action Adventure,9,140666736.83,150000021.94
+Drama Action War History,1,140000052.34,140000052.34
+History Romance War,1,140000034.21,140000034.21
+Adventure Action Fantasy,5,139800058.84,98000041.86
+Action Adventure Fantasy Science Fiction,6,137833408.07,140000073.95
+Drama Action Science Fiction,1,137000034.98,137000034.98
+Adventure Action Animation Fantasy Science Fiction,1,137000026.07,137000026.07
+Western Drama Adventure Thriller,1,135000100.64,135000100.64
+Fantasy Comedy Animation Science Fiction Family,1,135000063.47,135000063.47
+Fantasy Action Adventure Comedy,1,135000039.87,135000039.87
+Animation Comedy Family Western Adventure,1,135000029.91,135000029.91
+Animation Fantasy Family Comedy,1,133000030.48,133000030.48
+Adventure Thriller Science Fiction,1,132000048.57,132000048.57
+Adventure Animation Mystery,1,130000089.94,130000089.94
+Adventure Animation Family Comedy,1,130000084.69,130000084.69
+Animation Action Comedy Family Science Fiction,1,130000068.76,130000068.76
+Action Mystery Science Fiction,1,130000064.8,130000064.8
+Action Adventure History Romance Drama,1,130000050.56,130000050.56
+Fantasy Action Comedy Crime,1,130000039.45,130000039.45
+Action Adventure Comedy Drama Mystery,1,130000021.61,130000021.61
+Action Adventure Animation Family Fantasy,1,130000020.68,130000020.68
+Adventure Comedy Fantasy Family,1,127000115.6,127000115.6
+Adventure Fantasy Action,13,126684712.21,125000047.69
+Science Fiction Adventure Thriller,1,125000206.23,125000206.23
+Science Fiction Action Adventure Fantasy Comedy,1,125000143.35,125000143.35
+Science Fiction Action Drama Thriller,3,125000110.32,115000067.34
+Adventure Action Crime Mystery,1,125000081.5,125000081.5
+Fantasy Action Adventure,3,125000059.41,90000052.61
+Family Comedy Fantasy,1,123000045.42,123000045.42
+Action Science Fiction Adventure Mystery,1,120000067.7,120000067.7
+Adventure Fantasy Drama,2,120000061.69,120000061.69
+Family Adventure Animation Comedy,1,120000027.99,120000027.99
+Action Adventure Family Fantasy,2,120000020.21,120000020.21
+Action Family Science Fiction,1,120000017.06,120000017.06
+Action Science Fiction Adventure Fantasy,1,120000015.95,120000015.95
+Adventure Animation Family,4,117500026.79,117500019.49
+Action Adventure Science Fiction,20,117040325.8,130000056.32
+Action Adventure Comedy Science Fiction,2,115000097.73,115000097.73
+Drama Action History War,1,115000018.71,115000018.71
+Action Crime Fantasy,2,112500049.14,112500049.14
+Fantasy Adventure Family,2,112500027.91,112500027.91
+Adventure Drama Action,5,111468246.09,120000051.33
+Adventure Science Fiction Thriller,1,110000103.72,110000103.72
+Action War,1,110000071.51,110000071.51
+Thriller Action Fantasy Horror,1,110000046.83,110000046.83
+Action Comedy Drama Thriller,1,110000044.64,110000044.64
+Animation Family Adventure Comedy Fantasy,1,110000036.65,110000036.65
+Adventure Science Fiction Action,2,110000034.21,110000034.21
+Drama History War Action,1,110000023.66,110000023.66
+Adventure Action Thriller Science Fiction,10,109540039.06,127500032.37
+Drama Adventure Science Fiction,1,108000167.93,108000167.93
+Fantasy Action,3,108000061.12,139000082.5
+Action Thriller Science Fiction Adventure,3,105333379.87,126000037.68
+Romance Family Animation Music,1,105000062.48,105000062.48
+Adventure Animation Family Fantasy Science Fiction,2,105000050.09,105000050.09
+Fantasy Family Comedy Animation,1,105000032.47,105000032.47
+Family Animation Adventure Comedy,4,104000257.21,103000479.97
+Animation Drama,2,103650032.01,103650032.01
+Action Adventure,8,102400031.57,96500019.06
+Action Thriller Science Fiction Mystery,1,102000065.95,102000065.95
+Adventure Action Thriller Crime,2,102000058.12,102000058.12
+Action Adventure Crime,3,101000065.73,30000049.53
+Thriller Science Fiction Drama Mystery,1,100000058.99,100000058.99
+Adventure Action Thriller Mystery,1,100000058.85,100000058.85
+Drama Thriller Action,1,100000052.79,100000052.79
+Thriller Science Fiction Action Adventure,1,100000051.19,100000051.19
+Thriller Drama Adventure Action History,1,100000050.77,100000050.77
+Action Drama Horror Science Fiction Thriller,2,100000047.27,100000047.27
+Drama Animation Family,1,100000046.73,100000046.73
+Drama History Crime,1,100000046.16,100000046.16
+Action Thriller Romance,1,100000041.43,100000041.43
+Drama Science Fiction Adventure,1,100000034.04,100000034.04
+Fantasy Action Adventure Family,1,100000030.86,100000030.86
+War Action Adventure Drama Thriller,1,100000030.25,100000030.25
+Action Adventure Fantasy Science Fiction Thriller,1,100000021.68,100000021.68
+Action Fantasy Horror Mystery,1,100000020.65,100000020.65
+Western Adventure,1,100000016.76,100000016.76
+Adventure Family Fantasy,13,98675191.66,90000021.44
+Fantasy Adventure Comedy Family,1,97250420.34,97250420.34
+Adventure Action Science Fiction,14,97025064.61,82000060.52
+Animation Adventure Comedy Family,4,96750052.05,96500044.3
+Action Adventure Comedy Crime Thriller,3,96666702.16,92000040.2
+Science Fiction Adventure Action,2,96500035.04,96500035.04
+Romance Fantasy Family Drama,1,95000101.19,95000101.19
+Animation Comedy Adventure Family,1,95000065.23,95000065.23
+Action Adventure Fantasy Thriller,1,95000056.81,95000056.81
+Adventure Fantasy Action Thriller,3,95000039.58,115000041.5
+Drama Action Adventure History War,2,94000028.39,94000028.39
+Animation Comedy Family Fantasy,4,92500047.24,80000046.31
+Adventure Drama War,2,92500041.94,92500041.94
+Action Adventure Animation Family,1,92000077.82,92000077.82
+Fantasy Adventure Animation Family,2,90000093.12,90000093.12
+Science Fiction Thriller Drama,2,90000076.08,90000076.08
+Action Adventure Crime Mystery,1,90000057.83,90000057.83
+Action Adventure Comedy Crime Mystery,1,90000051.54,90000051.54
+Thriller Crime Mystery Drama,1,90000047.65,90000047.65
+Adventure Comedy Drama Fantasy,1,90000043.35,90000043.35
+Animation Adventure Family Fantasy,2,90000037.02,90000037.02
+Thriller Fantasy Comedy Family Mystery,1,90000016.3,90000016.3
+Adventure Comedy Drama Family Fantasy,1,90000011.36,90000011.36
+Fantasy Action Family,1,90000003.59,90000003.59
+Adventure Animation Comedy Family Fantasy,6,88333384.47,80000059.21
+Adventure Fantasy Action Comedy Family,3,88000041.4,85000032.04
+Adventure Fantasy Action Comedy Thriller,1,88000040.14,88000040.14
+Romance Drama History,1,88000024.1,88000024.1
+Action Adventure Science Fiction Thriller,7,86714424.88,70000027.57
+Fantasy Drama Thriller Mystery Romance,2,86000051.12,86000051.12
+Animation Family Comedy,5,85600031.82,78000041.25
+Adventure Fantasy Drama Comedy Science Fiction,1,85000048.13,85000048.13
+Adventure Fantasy Science Fiction,2,85000039.9,85000039.9
+Comedy Family Fantasy Romance,1,85000029.22,85000029.22
+Adventure Action Comedy Thriller,1,85000024.11,85000024.11
+Action Drama Adventure,2,84000052.44,84000052.44
+Mystery Adventure Comedy,1,84000031.44,84000031.44
+Fantasy Comedy Family Adventure,1,84000017.82,84000017.82
+Science Fiction Comedy Family Romance,1,83000006.25,83000006.25
+Science Fiction Adventure Mystery,2,82500046.75,82500046.75
+Family Animation Comedy Adventure,2,82500032.11,82500032.11
+Animation Comedy Family Adventure,4,81000069.95,74500084.51
+Animation Family Comedy Adventure,1,80000085.12,80000085.12
+Mystery Thriller Action,1,80000046.89,80000046.89
+Western Animation Adventure Comedy Family,1,80000041.67,80000041.67
+Animation Comedy Drama Family Fantasy,1,80000036.13,80000036.13
+History Crime Drama,1,80000033.69,80000033.69
+Action Drama History Thriller,1,80000028.22,80000028.22
+Fantasy Comedy Family Romance,1,80000023.53,80000023.53
+Horror Thriller Fantasy Mystery,1,80000019.38,80000019.38
+Comedy Family Animation Adventure,1,80000011.19,80000011.19
+Thriller Science Fiction Adventure Action,1,80000007.34,80000007.34
+Fantasy Action Thriller Science Fiction,1,78000047.44,78000047.44
+Action Adventure Thriller,20,78000035.3,70000036.21
+Crime Thriller Horror,1,78000010.08,78000010.08
+Animation Family,25,76991146.02,60000051.15
+Drama Horror Action Thriller Science Fiction,2,75325041.68,75325041.68
+Science Fiction Adventure Fantasy,1,75000068.55,75000068.55
+Comedy Action Adventure,1,75000048.74,75000048.74
+Drama Thriller History War,1,75000038.83,75000038.83
+Fantasy Action Drama,1,75000037.92,75000037.92
+Animation Comedy Family Science Fiction,1,75000029.56,75000029.56
+Comedy Family Animation Fantasy Music,1,75000029.41,75000029.41
+Comedy Fantasy Family Music Animation,1,75000023.47,75000023.47
+Drama Thriller Fantasy Mystery,1,75000020.22,75000020.22
+Animation Action Science Fiction Family Adventure,1,75000014.44,75000014.44
+Action War Science Fiction,1,75000011.87,75000011.87
+Adventure Animation Action Comedy Family,1,75000010.55,75000010.55
+Adventure Fantasy Animation Action Comedy,1,75000008.1,75000008.1
+Action Science Fiction Drama,2,74600050.72,74600050.72
+Fantasy Animation Family,2,73244282.48,73244282.48
+Crime Mystery,1,73000020.79,73000020.79
+Animation Adventure Family,5,72460048.95,35000005.78
+Drama Thriller Science Fiction Mystery,1,72000028.85,72000028.85
+Adventure Action,7,71285764.63,45000009.03
+Adventure Action Comedy Thriller Crime,3,70666694.03,47000007.86
+Fantasy Adventure Animation Comedy Family,3,70666690.03,50000020.24
+Drama Action Thriller War,1,70000072.6,70000072.6
+Horror Action Drama Fantasy War,1,70000064.46,70000064.46
+Fantasy Action Horror,1,70000058.4,70000058.4
+Adventure Fantasy Romance Family,1,70000048.03,70000048.03
+War Drama History Action,1,70000043.87,70000043.87
+Action Mystery Thriller,2,70000043.74,70000043.74
+Adventure Action Animation,1,70000035.6,70000035.6
+Adventure Fantasy Comedy Family,1,70000033.65,70000033.65
+Action Comedy Crime Thriller,5,70000032.02,84000044.34
+Adventure Animation Drama Family Music,1,70000029.46,70000029.46
+Drama Action History Thriller,1,70000029.04,70000029.04
+Action Drama War,1,70000027.06,70000027.06
+Animation Action Comedy Family,2,70000026.18,70000026.18
+Mystery Action Thriller Science Fiction Adventure,1,70000024.66,70000024.66
+Science Fiction Animation Family Comedy Adventure,1,70000023.66,70000023.66
+Romance Comedy Adventure,1,70000021.79,70000021.79
+Thriller Drama Romance,1,70000018.93,70000018.93
+Action Adventure Comedy Romance,1,70000018.26,70000018.26
+Adventure Drama History,2,70000017.91,70000017.91
+Comedy Family Romance Fantasy,1,70000013.54,70000013.54
+Animation Music Family,1,70000006.68,70000006.68
+Action Fantasy Thriller,2,69500043.87,69500043.87
+Action Fantasy Horror,1,69000038.63,69000038.63
+Action Thriller Drama,2,69000019.58,69000019.58
+Fantasy Comedy Romance Science Fiction,2,69000019.03,69000019.03
+Adventure Fantasy Drama Romance,4,68750107.16,59000100.94
+Animation Family Adventure,3,68333363.86,80000010.09
+War Drama Action,1,68000139.58,68000139.58
+Drama Mystery Romance Science Fiction Thriller,1,68000027.3,68000027.3
+Thriller Action Romance Science Fiction Adventure,1,68000020.91,68000020.91
+Adventure Fantasy Action Comedy Science Fiction,1,68000012.95,68000012.95
+Action Adventure Fantasy War,1,67000012.28,67000012.28
+Fantasy Action Science Fiction,1,66000047.48,66000047.48
+Action Comedy Crime Romance,2,66000022.69,66000022.69
+Adventure Comedy Family Fantasy,4,65750021.15,42500014.47
+Fantasy Comedy Family,7,65428590.93,50000019.83
+Action Adventure War,1,65000065.2,65000065.2
+Science Fiction Action Horror Thriller Adventure,1,65000049.66,65000049.66
+Adventure Drama Romance Action,1,65000036.67,65000036.67
+Mystery Drama,1,65000027.87,65000027.87
+Animation Action Family Science Fiction,1,65000024.86,65000024.86
+Comedy Action,2,65000023.3,65000023.3
+Crime Action Mystery Thriller,1,65000015.86,65000015.86
+Family Fantasy Science Fiction Adventure,1,65000015.19,65000015.19
+Adventure Family Science Fiction,2,65000014.88,65000014.88
+Action Adventure Drama Romance Thriller,1,65000014.87,65000014.87
+Action Adventure Comedy Crime Romance,1,65000002.95,65000002.95
+Fantasy,6,64833361.52,37500017.53
+Drama History Thriller,3,64333352.34,63000024.7
+Adventure Animation Fantasy,1,64000035.38,64000035.38
+Romance Comedy Crime,2,63073340.82,63073340.82
+Comedy Crime Science Fiction,1,63000040.14,63000040.14
+Drama Action Western,1,63000013.86,63000013.86
+Action Adventure Comedy Family Fantasy,3,62666689.42,57000009.28
+Action Adventure Comedy Thriller Crime,1,62000011.26,62000011.26
+Animation Comedy Family,20,61650039.71,59000015.6
+Action Adventure Animation Comedy Family,4,61500019.98,50500010.86
+Action Comedy Science Fiction,9,61405646.31,35000019.09
+Action History War,5,61400016.83,75000019.71
+Fantasy Drama Crime,1,60000103.7,60000103.7
+Horror Romance,1,60000050.16,60000050.16
+Comedy Music Family Fantasy Animation,1,60000047.34,60000047.34
+Action Adventure Drama Mystery Romance,1,60000045.51,60000045.51
+Action Fantasy Adventure,1,60000037.54,60000037.54
+Horror Science Fiction Mystery,1,60000029.79,60000029.79
+Adventure Action Horror,1,60000029.26,60000029.26
+Action Thriller Adventure Science Fiction,1,60000029.21,60000029.21
+Action Adventure Mystery Science Fiction Thriller,1,60000029.02,60000029.02
+Action Science Fiction Fantasy Thriller Horror,1,60000028.35,60000028.35
+Animation Adventure Family Comedy,1,60000023.7,60000023.7
+Drama Fantasy Mystery Romance,1,60000022.74,60000022.74
+Crime Mystery Thriller Action,1,60000021.25,60000021.25
+Comedy Drama Romance Fantasy,1,60000019.71,60000019.71
+Crime Thriller Drama,2,60000019.16,60000019.16
+Comedy Science Fiction Adventure Family,1,60000018.68,60000018.68
+Action Crime Comedy,2,60000016.74,60000016.74
+Adventure Fantasy Action Drama,1,60000015.41,60000015.41
+Action Comedy Thriller Crime Science Fiction,1,60000014.85,60000014.85
+Action Adventure Horror Science Fiction,1,60000002.14,60000002.14
+War Action,1,58800087.53,58800087.53
+Adventure Horror Comedy,1,58000045.35,58000045.35
+Family Animation,6,58000026.17,49000025.74
+Music Drama Crime Romance,1,58000008.59,58000008.59
+Adventure Fantasy Action Thriller Science Fiction,2,57500058.85,57500058.85
+Action Comedy Drama Family Thriller,1,56000035.48,56000035.48
+Adventure Drama Action Thriller,1,56000023.44,56000023.44
+Action Drama Mystery Thriller Crime,2,55500028.3,55500028.3
+Adventure Animation Drama Family,1,55000047.85,55000047.85
+Action Adventure Crime Drama Mystery,2,55000032.71,55000032.71
+Action Thriller Crime Adventure,1,55000032.66,55000032.66
+Action Crime Science Fiction Thriller,2,55000025.69,55000025.69
+Adventure Action Comedy Western,1,55000025.4,55000025.4
+Comedy Animation Family,2,55000023.51,55000023.51
+Action Thriller Adventure Crime,2,55000017.24,55000017.24
+Drama Thriller Crime Mystery Romance,1,55000015.06,55000015.06
+History Drama Music,1,55000007.03,55000007.03
+Adventure Science Fiction,4,54500048.25,50500049.15
+Action Science Fiction Thriller,10,54400024.84,44500015.66
+Drama Adventure,4,54250022.55,46000021.89
+Action Thriller Fantasy,1,54000084.63,54000084.63
+Fantasy Horror Action Thriller,1,54000067.17,54000067.17
+Action Science Fiction,17,53982396.03,45000014.57
+Adventure Animation Comedy Family,11,53909122.82,40000041.26
+Romance Drama Mystery,2,53000027.88,53000027.88
+Adventure Fantasy Animation Family,2,53000021.22,53000021.22
+Drama Romance Thriller,6,52916708.26,27000057.75
+Science Fiction Horror Action,2,52500030.53,52500030.53
+Adventure Action Thriller,24,52360455.97,29000026.66
+Drama Fantasy Romance,3,52333355.74,55000021.27
+Mystery Drama Thriller Crime,1,52000023.66,52000023.66
+Action Comedy Fantasy,1,52000015.21,52000015.21
+Action Drama Mystery Thriller,6,51500031.12,65000065.93
+Family Fantasy,2,51500027.78,51500027.78
+Adventure Drama Family,8,51187517.21,36500017.47
+Comedy Fantasy,5,51000031.58,35000023.84
+Mystery Thriller Crime,2,51000012.81,51000012.81
+Crime Drama Comedy,2,50350062.38,50350062.38
+Action Adventure Comedy Family,3,50333356.71,50000021.31
+Science Fiction Thriller Romance,1,50200026.61,50200026.61
+Fantasy Comedy Music,1,50000065.9,50000065.9
+Fantasy Action Science Fiction Thriller,1,50000049.02,50000049.02
+Science Fiction Action Horror,1,50000045.86,50000045.86
+Drama Western,2,50000043.44,50000043.44
+Crime Fantasy Drama,1,50000042.55,50000042.55
+Action Drama History Thriller War,1,50000042.53,50000042.53
+Romance Animation Adventure Comedy Family,1,50000034.89,50000034.89
+Comedy Horror Fantasy,1,50000033.99,50000033.99
+Family Comedy Music Romance,1,50000031.16,50000031.16
+Fantasy Thriller Action Crime,1,50000030.39,50000030.39
+Action Drama Science Fiction Thriller,2,50000025.49,50000025.49
+Action Adventure Drama History Romance,2,50000025.47,50000025.47
+Adventure Family Fantasy Science Fiction Thriller,1,50000023.94,50000023.94
+Action Adventure Drama Mystery Science Fiction,2,50000021.72,50000021.72
+War Action Drama History Thriller,1,50000021.59,50000021.59
+Crime Drama Family,1,50000020.42,50000020.42
+Comedy Adventure Crime Family,1,50000014.81,50000014.81
+Comedy Family Adventure Fantasy Romance,1,50000012.05,50000012.05
+Action Thriller Mystery Romance,1,50000008.19,50000008.19
+Action Thriller Science Fiction,13,49723121.88,30000046.38
+Animation,2,49500017.4,49500017.4
+Drama Science Fiction Thriller,4,49375023.01,57500022.76
+Action Drama Thriller Crime,4,49150029.83,49300016.2
+Crime Action Science Fiction,1,49000116.7,49000116.7
+Thriller Action Drama,3,49000018.4,68000022.39
+Action Comedy Thriller Crime Mystery,1,49000002.81,49000002.81
+Adventure,13,48538475.97,32000004.12
+Thriller Crime Mystery,4,48125022.67,45750030.53
+Fantasy Drama Mystery,2,48000048.64,48000048.64
+Thriller Action Science Fiction,2,48000023.63,48000023.63
+Drama Crime Romance,1,48000018.1,48000018.1
+Adventure Comedy Drama,2,47500015.7,47500015.7
+Adventure Drama Science Fiction,4,47250194.35,11500021.04
+Action Western Drama Fantasy Thriller,1,47000022.58,47000022.58
+Animation Comedy Family Fantasy Science Fiction,1,47000010.41,47000010.41
+Action Crime Drama,6,46833369.36,29000016.94
+Drama Mystery Thriller Crime,4,46750021.19,43500015.98
+Thriller Action Drama Science Fiction,2,46500069.24,46500069.24
+Action Horror Science Fiction,2,46500009.69,46500009.69
+Drama Thriller Mystery War,1,46000012.97,46000012.97
+Drama Horror Mystery Thriller,5,45900020.07,43000029.11
+Thriller Mystery,8,45625026.85,22500030.08
+Action Thriller,40,45205027.85,37500011.96
+Family Animation Drama,1,45000090.46,45000090.46
+Action Science Fiction Adventure Comedy Family,1,45000053.09,45000053.09
+Crime Adventure Action Comedy Thriller,1,45000035.66,45000035.66
+Comedy Crime Action,1,45000032.62,45000032.62
+Action Comedy Crime Drama Music,1,45000032.22,45000032.22
+Adventure Comedy Science Fiction,4,45000029.1,35000035.55
+Adventure Horror Thriller,1,45000027.68,45000027.68
+Comedy Family Music,1,45000017.05,45000017.05
+Action Thriller Crime Mystery,1,45000014.51,45000014.51
+Comedy Romance Family,2,45000013.99,45000013.99
+Adventure Drama Action History War,2,45000012.57,45000012.57
+Adventure Action Horror Science Fiction,1,45000006.51,45000006.51
+Action Drama Thriller,19,44580553.37,50000003.31
+Comedy Family Fantasy,5,44400026.22,32000016.9
+Action Adventure Crime Thriller,6,44333354.85,45500018.46
+Crime Drama Mystery Western,1,44000068.72,44000068.72
+Adventure Action Thriller Crime Mystery,1,44000054.88,44000054.88
+Action Adventure Romance Science Fiction Thriller,1,44000042.93,44000042.93
+Action Science Fiction War,1,44000007.89,44000007.89
+Action Drama History Western,1,44000005.38,44000005.38
+Adventure Comedy Family Romance,2,43500018.08,43500018.08
+Adventure Comedy Family Science Fiction,3,43333380.29,40000045.77
+War,2,43000028.69,43000028.69
+Thriller Adventure Action,2,42500039.49,42500039.49
+Fantasy Drama Horror Action Thriller,2,42500008.1,42500008.1
+Fantasy Thriller Horror,1,42000045.15,42000045.15
+Crime Drama Action Thriller,2,42000027.68,42000027.68
+Drama Thriller Mystery Romance,1,42000014.83,42000014.83
+Action Adventure Comedy Thriller,6,42000009.87,44500010.93
+Adventure Fantasy Action Western Thriller,1,42000007.35,42000007.35
+Action Thriller Adventure,5,41700037.61,22000009.09
+Mystery Thriller Drama,3,41333409.1,40000073.09
+Animation Family Music,2,41140023.7,41140023.7
+Drama Thriller Mystery,8,41060992.65,40000026.46
+Crime Comedy Action,2,41000034.14,41000034.14
+Thriller Fantasy Action Comedy,1,41000014.65,41000014.65
+Action Adventure Thriller War,3,40666711.01,44000038.65
+Drama Action Thriller Science Fiction,2,40500023.24,40500023.24
+Action Adventure Comedy,20,40430043.44,27000032.39
+Thriller Crime,8,40377555.48,18610040.83
+Action Thriller Crime,19,40152662.75,32000047.56
+Action Science Fiction Adventure Thriller,1,40000047.65,40000047.65
+Romance Horror,1,40000045.02,40000045.02
+Romance Fantasy Animation Music,1,40000043.57,40000043.57
+Drama Adventure Romance Thriller,1,40000041.36,40000041.36
+Fantasy Action Science Fiction Thriller Horror,1,40000039.38,40000039.38
+Thriller Drama History,1,40000038.31,40000038.31
+Fantasy Drama Thriller Romance,1,40000036.96,40000036.96
+Action Thriller Crime Drama,1,40000033.79,40000033.79
+Adventure Action Comedy,1,40000028.03,40000028.03
+Comedy Adventure Fantasy Science Fiction Action,1,40000023.09,40000023.09
+Animation Comedy Adventure Family Science Fiction,1,40000018.14,40000018.14
+Adventure Action Family,1,40000016.28,40000016.28
+Action Adventure War History,1,40000016.25,40000016.25
+Fantasy Animation Drama Romance Family,1,40000016.06,40000016.06
+Crime Action Adventure,1,40000007.83,40000007.83
+Adventure Family Fantasy Animation,1,40000005.06,40000005.06
+Adventure Fantasy Animation Comedy Science Fiction,1,40000004.24,40000004.24
+Action Crime Thriller,30,39724024.16,34000028.77
+Action,21,39714308.89,28000011.86
+Drama Horror Science Fiction Thriller,3,39666687.67,26000024.11
+Fantasy Drama,4,39500017.24,39000024.83
+Action Crime,11,39227304.97,35000028.67
+Fantasy Horror Action,2,39000048.78,39000048.78
+Drama Romance Fantasy,1,39000037.49,39000037.49
+Fantasy Comedy Romance,2,39000031.55,39000031.55
+Comedy Action Adventure Fantasy Science Fiction,1,39000022.16,39000022.16
+Science Fiction,14,38291095.14,12000004.7
+Drama Adventure Western,1,38000049.29,38000049.29
+Action Adventure Family,1,38000024.09,38000024.09
+Action Adventure Comedy Family Science Fiction,1,38000022.0,38000022.0
+Adventure Action Comedy Romance,1,38000006.76,38000006.76
+Drama War Romance Western,1,38000005.52,38000005.52
+Comedy Fantasy Romance,5,37600022.61,37000041.57
+Fantasy Comedy,4,37500050.15,35000044.03
+Action Comedy Thriller Romance,2,37500018.41,37500018.41
+Drama Fantasy Comedy,2,37500011.5,37500011.5
+Animation Comedy,3,37333350.44,12000012.61
+Drama Thriller Horror,1,37000011.49,37000011.49
+Action Adventure Mystery Thriller,1,37000004.13,37000004.13
+Action Drama Thriller War,4,36950020.92,40000030.55
+Action Fantasy Science Fiction Thriller,1,36500002.79,36500002.79
+Science Fiction Action Adventure Thriller,10,36400023.69,34000017.18
+Action Crime Drama Thriller,25,36140022.3,20000018.67
+Thriller Science Fiction Mystery Romance,1,36000070.4,36000070.4
+Science Fiction Comedy Adventure,1,36000033.93,36000033.93
+Drama History Mystery,1,36000003.7,36000003.7
+Drama Action Thriller Crime,10,35900017.11,31000018.88
+Thriller Drama Crime,5,35400029.05,22000029.23
+Fantasy Drama Romance,3,35000056.76,25000082.05
+Fantasy Action Adventure Science Fiction Thriller,1,35000051.93,35000051.93
+Horror Comedy Romance,1,35000043.74,35000043.74
+Drama Crime History,1,35000028.07,35000028.07
+Drama Adventure Science Fiction Romance,1,35000024.61,35000024.61
+Action Comedy Family Adventure,1,35000021.54,35000021.54
+Action Comedy Western Crime,1,35000020.28,35000020.28
+Thriller Action Mystery,1,35000019.89,35000019.89
+Comedy Drama Romance Science Fiction,2,35000016.57,35000016.57
+Drama Fantasy Horror,1,35000011.64,35000011.64
+Thriller Crime Romance,1,35000009.07,35000009.07
+Drama Romance Adventure War,1,35000006.52,35000006.52
+War Adventure Drama Romance,2,35000006.49,35000006.49
+Crime History,1,35000005.93,35000005.93
+Drama Fantasy Horror Mystery Romance,1,35000003.75,35000003.75
+Science Fiction Action Thriller,3,34333363.49,35000027.93
+Action Mystery Science Fiction Thriller,1,34000131.82,34000131.82
+Action Adventure Thriller Science Fiction,1,34000029.89,34000029.89
+Family Fantasy Animation Adventure,1,34000012.87,34000012.87
+Romance Drama Adventure,1,34000001.66,34000001.66
+Drama Science Fiction,9,33124483.59,15000095.13
+Action Horror Mystery Science Fiction Thriller,1,33000028.35,33000028.35
+Action Crime Horror Thriller,1,33000019.64,33000019.64
+Adventure Comedy Crime Science Fiction,1,33000018.32,33000018.32
+Family Fantasy Comedy,2,33000016.51,33000016.51
+Comedy Romance Drama,16,32687525.18,30000021.44
+Crime Comedy Romance,3,32666679.25,35000013.93
+Action Crime Mystery Thriller,2,32500009.44,32500009.44
+Comedy Drama Family Science Fiction,2,32500003.57,32500003.57
+Crime Drama Mystery Thriller,15,32066684.02,35000005.53
+Music Adventure Animation Action Comedy,1,32000026.51,32000026.51
+Action Science Fiction Thriller Crime,1,32000025.8,32000025.8
+Family Comedy,8,32000018.85,26500024.91
+Drama Fantasy Romance Science Fiction,1,32000015.04,32000015.04
+Comedy Fantasy Science Fiction,6,32000014.68,38500009.3
+Comedy War,2,32000012.6,32000012.6
+War Crime Drama Mystery Romance,1,32000005.35,32000005.35
+Animation Comedy Family Music,1,32000004.1,32000004.1
+Drama War,16,31950019.66,28250026.99
+Drama Science Fiction Mystery,3,31666687.24,5000001.73
+Romance Comedy Family,2,31500012.51,31500012.51
+Comedy Adventure,5,31400027.44,16000014.76
+Action Adventure Drama Thriller,13,31384631.51,35000006.82
+Horror Action Science Fiction,4,31250024.5,39000026.39
+Drama Adventure Action History,1,31000023.61,31000023.61
+Crime Drama Science Fiction Thriller,1,31000019.26,31000019.26
+Music Drama Comedy,2,31000011.11,31000011.11
+Drama History Romance,14,30818939.49,30557516.18
+Crime Thriller,15,30293362.9,25000032.85
+Action Adventure Animation Science Fiction Thriller,1,30000055.81,30000055.81
+Adventure Fantasy Mystery,1,30000037.18,30000037.18
+Romance Drama Thriller Crime,1,30000034.42,30000034.42
+Crime Comedy Adventure,1,30000034.39,30000034.39
+Drama Thriller History,2,30000034.16,30000034.16
+Adventure Drama Romance War,1,30000026.95,30000026.95
+Comedy Drama Romance Music,1,30000023.98,30000023.98
+Action Adventure Fantasy Horror Science Fiction,2,30000017.82,30000017.82
+Action Adventure Comedy Western,2,30000014.05,30000014.05
+Adventure Comedy Crime,1,30000012.82,30000012.82
+War Drama History,3,30000009.95,5.53
+Drama Mystery Romance Thriller,1,30000009.3,30000009.3
+Action Adventure Crime Drama,1,30000009.28,30000009.28
+Action Comedy Crime Drama,2,30000008.96,30000008.96
+Comedy Drama Family Fantasy,1,30000005.74,30000005.74
+Drama Action Thriller Romance,1,30000005.13,30000005.13
+Fantasy Adventure Animation,1,30000002.63,30000002.63
+Action Comedy Crime,22,29772745.19,25000025.56
+Thriller Crime Drama,15,29283357.36,25500012.76
+Comedy Family Romance,4,29250013.73,23500021.51
+Drama Mystery Thriller Fantasy,1,29000024.24,29000024.24
+Comedy Family Science Fiction,5,29000010.97,17000003.56
+Drama Romance Western,2,28500005.26,28500005.26
+Action Fantasy,5,28250023.16,18000016.47
+Animation Family Comedy Adventure Fantasy,1,28000092.98,28000092.98
+Romance Horror Comedy Thriller,1,28000028.4,28000028.4
+Comedy Drama Family Fantasy Romance,1,28000022.07,28000022.07
+Adventure Fantasy Animation Science Fiction Family,1,28000002.44,28000002.44
+Action Comedy Thriller,11,27854555.41,20000026.4
+Drama History War,16,27742953.73,17919905.53
+Action Drama History War,3,27666694.7,10000019.52
+Comedy Science Fiction,6,27666692.33,17500025.27
+Comedy Drama Music Romance,3,27666676.6,8000000.71
+Adventure Drama,9,27611137.38,15000043.64
+Comedy Crime Drama Thriller,2,27500007.78,27500007.78
+Drama Family Fantasy Adventure,1,27000047.86,27000047.86
+Music Comedy Action Crime,1,27000044.71,27000044.71
+Mystery Science Fiction,1,27000039.32,27000039.32
+Family Comedy Action,1,27000014.79,27000014.79
+Thriller Science Fiction Action Crime,1,27000013.31,27000013.31
+Adventure Comedy Drama Family,1,27000011.87,27000011.87
+Horror Comedy Action Science Fiction Thriller,1,27000011.68,27000011.68
+Action Fantasy Science Fiction,3,27000010.55,26000007.96
+Action Crime Drama History Thriller,1,27000007.73,27000007.73
+Crime Action Drama,1,27000003.12,27000003.12
+Action Adventure Science Fiction Romance,1,27000002.42,27000002.42
+Family Animation Adventure,3,26666680.02,20000019.82
+Action Crime Drama Mystery Thriller,5,26600029.67,30000055.42
+Romance Comedy,20,26575021.85,21500037.13
+Adventure Fantasy Animation,1,26500060.73,26500060.73
+Crime Drama Mystery,9,26237664.29,19500015.01
+Science Fiction Mystery Thriller,1,26000066.1,26000066.1
+Crime Thriller Mystery,1,26000022.52,26000022.52
+Drama Horror Mystery,2,26000017.22,26000017.22
+Action Crime Drama Western,1,26000010.98,26000010.98
+Thriller Adventure Mystery Fantasy,1,26000007.18,26000007.18
+Adventure Family Science Fiction Thriller,1,26000005.89,26000005.89
+Drama Horror Thriller Crime,2,26000005.44,26000005.44
+Romance Comedy Crime Drama,2,25800034.82,25800034.82
+Action Comedy Drama,3,25666676.62,24000003.11
+History Action Drama Adventure War,1,25485009.8,25485009.8
+Mystery Science Fiction Thriller,3,25333348.38,10000022.89
+Comedy Family,36,25222233.15,17500005.69
+Action Thriller Mystery,2,25000041.85,25000041.85
+Crime Drama History Thriller,1,25000038.27,25000038.27
+Thriller Crime Action,1,25000031.89,25000031.89
+Romance History,1,25000031.79,25000031.79
+Thriller Action Drama Crime,1,25000031.36,25000031.36
+Action Adventure Drama History Western,1,25000030.54,25000030.54
+Action Adventure Comedy Fantasy,1,25000029.8,25000029.8
+Thriller Action Drama Music Romance,1,25000026.58,25000026.58
+Action Adventure Crime Mystery Thriller,1,25000024.9,25000024.9
+Drama Mystery Crime,1,25000018.96,25000018.96
+Science Fiction Adventure Action Comedy Family,1,25000015.51,25000015.51
+Romance Adventure Action History,1,25000012.32,25000012.32
+Fantasy Horror Science Fiction Thriller,1,25000012.18,25000012.18
+Horror Comedy Music,1,25000012.11,25000012.11
+Crime Drama History,1,25000009.17,25000009.17
+Action Comedy Fantasy Science Fiction,1,25000008.19,25000008.19
+Action Adventure Fantasy Horror,1,25000007.01,25000007.01
+Adventure Fantasy Drama Comedy Music,1,25000006.89,25000006.89
+Action Adventure Comedy Fantasy Science Fiction,1,25000004.02,25000004.02
+History Action Drama,1,25000001.89,25000001.89
+Drama Horror Thriller,12,24983942.35,11000028.54
+Crime Mystery Thriller,8,24567520.52,22050013.1
+Drama Thriller Crime,16,24456273.72,13000011.85
+Action Comedy Romance,3,24333352.37,6000001.43
+Fantasy Animation Adventure,1,24000049.55,24000049.55
+Drama Thriller Crime Mystery,3,24000029.05,27000036.92
+Science Fiction Adventure,1,24000022.26,24000022.26
+Fantasy Comedy Science Fiction Family,1,24000006.59,24000006.59
+Adventure Family Fantasy Music,1,24000002.75,24000002.75
+Drama Horror Thriller Romance,2,23750007.36,23750007.36
+Action Adventure Crime Drama Thriller,2,23500010.43,23500010.43
+Science Fiction Thriller,7,23442886.93,12000032.94
+Comedy Thriller Crime,3,23416678.94,30250015.59
+Romance Comedy Crime Fantasy,1,23000085.3,23000085.3
+Romance Science Fiction Drama,1,23000053.68,23000053.68
+Thriller Science Fiction Action,1,23000018.49,23000018.49
+History Drama Thriller Crime Mystery,1,23000015.68,23000015.68
+Drama Action History,1,23000007.88,23000007.88
+Comedy Drama Fantasy Romance,6,22750018.33,12000013.94
+Comedy Crime,30,22728354.35,13500040.69
+Thriller Action,3,22650038.06,18000021.64
+Thriller Science Fiction,5,22600028.55,12000023.16
+Comedy Drama History,7,22600018.35,18000024.55
+Adventure Comedy Family Fantasy Science Fiction,2,22500012.53,22500012.53
+Crime Drama Thriller,43,22389557.07,19000018.17
+Thriller Action Horror,3,22333339.13,0.69
+Drama Crime Thriller,11,22000023.66,20000020.5
+Crime Drama Mystery Thriller Action,1,22000023.22,22000023.22
+Action Comedy Family,3,22000020.83,28000014.64
+Animation Adventure Romance,1,22000014.87,22000014.87
+Action Adventure Crime Science Fiction Thriller,1,22000014.73,22000014.73
+Romance Drama History War Music,1,22000013.96,22000013.96
+Family Horror,1,22000004.37,22000004.37
+Horror Mystery Thriller,23,21902191.97,12500008.78
+Drama Mystery Thriller,21,21869059.91,18000013.63
+Action Drama Crime,2,21865266.94,21865266.94
+Thriller Action Crime,4,21750032.89,16000025.26
+Horror Science Fiction Thriller,7,21500009.06,10000016.79
+Action Adventure Drama,13,21215398.95,28.98
+Thriller Science Fiction Mystery,5,21150034.49,16000019.89
+Thriller Drama Mystery,7,21142879.72,20000022.05
+Animation Comedy Music,1,21000027.2,21000027.2
+Horror Action,3,21000018.04,18000007.92
+Music Drama Romance,4,20750018.26,19000019.94
+Drama Crime,26,20722349.02,10000012.68
+Drama Thriller War,3,20666694.33,21000013.91
+Comedy Romance,144,20624642.17,12750006.79
+Adventure Comedy Family,6,20500009.66,26500012.95
+Adventure Drama Thriller,3,20333363.28,18000052.46
+Comedy,282,20316779.34,14500013.91
+Drama Thriller Science Fiction,3,20166689.21,500026.41
+Mystery Adventure Crime,1,20000062.93,20000062.93
+Science Fiction Drama Romance,1,20000056.48,20000056.48
+Comedy Action Science Fiction,1,20000055.96,20000055.96
+Comedy Romance Crime Drama Mystery,1,20000045.74,20000045.74
+Horror Crime,1,20000036.13,20000036.13
+Mystery Horror Action,1,20000028.87,20000028.87
+Fantasy Horror Action Thriller Science Fiction,1,20000028.02,20000028.02
+Thriller Horror Mystery,1,20000023.29,20000023.29
+Adventure Family Drama Comedy,1,20000022.0,20000022.0
+Comedy Documentary Action,1,20000020.99,20000020.99
+Comedy Western,3,20000019.42,32.81
+Action Crime Thriller Drama,1,20000017.84,20000017.84
+Action Drama Fantasy Horror Thriller,1,20000017.02,20000017.02
+Drama Western Crime,1,20000016.07,20000016.07
+Adventure Drama Fantasy Romance,1,20000014.37,20000014.37
+Comedy Animation Adventure Family,1,20000014.18,20000014.18
+Action Comedy Crime Fantasy,1,20000013.66,20000013.66
+Fantasy Drama Comedy Thriller,1,20000012.31,20000012.31
+Thriller Horror Drama Mystery,1,20000011.62,20000011.62
+Comedy Drama Romance Thriller,1,20000011.2,20000011.2
+Action Comedy Horror Mystery Science Fiction,1,20000010.62,20000010.62
+Adventure Action Horror Science Fiction Thriller,1,20000009.86,20000009.86
+Action Fantasy Horror Thriller,1,20000009.29,20000009.29
+Animation Fantasy Science Fiction,1,20000009.13,20000009.13
+Adventure Family Science Fiction Action,1,20000008.27,20000008.27
+Fantasy Horror Science Fiction,2,20000008.16,20000008.16
+Drama Action Comedy Western Music,1,20000007.9,20000007.9
+Adventure Thriller,2,20000006.97,20000006.97
+Comedy Thriller Crime Action,1,20000006.4,20000006.4
+Drama Romance Comedy Music,1,20000004.75,20000004.75
+Action Comedy Drama Romance,1,20000002.03,20000002.03
+Action Comedy,36,19888905.21,7500006.62
+Action Drama Romance,4,19787510.81,2075004.56
+Horror Mystery,16,19567216.32,17500033.57
+Crime Action Thriller,5,19380018.27,15000045.32
+Action Drama Western,3,19166685.9,25000015.33
+Drama Action Thriller Crime War,1,19100010.56,19100010.56
+Fantasy Drama War,1,19000090.81,19000090.81
+Adventure Comedy Science Fiction Family,1,19000076.6,19000076.6
+Adventure Animation Comedy Fantasy,1,19000066.24,19000066.24
+Horror Action Thriller Crime,1,19000064.18,19000064.18
+Horror Thriller Drama,1,19000030.21,19000030.21
+History Drama,11,19000015.87,13000023.38
+Drama Crime Mystery,1,19000011.47,19000011.47
+Action Comedy Romance Thriller,2,19000005.09,19000005.09
+Animation Family Action Adventure Comedy,1,19000000.74,19000000.74
+Family Fantasy Music,1,19000000.07,19000000.07
+Music Documentary,4,18955594.38,7761180.2
+Drama History,37,18786397.43,18000013.92
+Action Drama History,8,18601259.5,16000005.73
+Adventure Comedy,4,18537514.06,13075011.08
+Adventure Drama Comedy,1,18500044.51,18500044.51
+Comedy Romance Fantasy,1,18500016.67,18500016.67
+Drama Mystery Science Fiction Thriller,3,18333347.73,25000017.6
+Action Drama,14,18214304.6,17500012.88
+Drama Music Romance,14,18092089.2,5000023.62
+Comedy Family Adventure Crime,1,18000081.49,18000081.49
+Fantasy Drama Comedy Romance Family,1,18000020.72,18000020.72
+Romance Music Family,1,18000018.49,18000018.49
+Action Adventure Romance Western,1,18000011.73,18000011.73
+History,1,18000010.14,18000010.14
+Action Animation Science Fiction,1,18000009.24,18000009.24
+Action Adventure Crime Drama Family,1,18000008.32,18000008.32
+Drama Thriller Mystery Music Romance,1,18000006.19,18000006.19
+Thriller Drama Music Crime,1,18000005.38,18000005.38
+War Comedy Drama,1,18000004.5,18000004.5
+Family Drama,2,18000003.57,18000003.57
+Crime Drama Thriller History,1,18000001.14,18000001.14
+Mystery Adventure Comedy Romance Drama,1,17700015.98,17700015.98
+Comedy Drama Family Music Romance,2,17500017.79,17500017.79
+Action Adventure Drama History,2,17500008.56,17500008.56
+Fantasy Drama Comedy Family,3,17333355.66,22000016.23
+Crime Comedy,2,17000023.63,17000023.63
+Comedy Adventure Romance,2,17000020.4,17000020.4
+Action Adventure Comedy Drama Science Fiction,1,17000009.35,17000009.35
+Action Western,4,16750007.21,16000011.06
+Thriller Crime Drama Mystery,3,16666697.13,20000038.8
+Music Drama,5,16640007.45,13000011.88
+Science Fiction Comedy Crime,1,16500036.16,16500036.16
+Comedy Drama Romance,109,16152623.8,7000015.21
+Drama Romance Comedy,5,16040013.78,3200011.93
+Adventure Family Fantasy Comedy Romance,1,16000044.53,16000044.53
+Thriller Crime Horror,2,16000027.82,16000027.82
+Adventure Fantasy Animation Action Family,1,16000009.19,16000009.19
+Comedy Romance Horror,1,16000007.25,16000007.25
+Action Adventure Drama Romance,5,16000006.56,3.71
+Music,3,16000005.78,18000007.87
+Romance Drama,21,15595253.43,7000008.18
+Drama Fantasy,7,15542870.53,5000008.75
+Mystery Crime Drama Thriller,1,15500006.63,15500006.63
+Thriller Drama,15,15270020.31,5000035.25
+Drama Mystery,6,15048010.0,10644019.7
+Drama Comedy Family,5,15036012.91,180007.07
+Action Romance War,1,15000058.9,15000058.9
+Adventure Drama History War,1,15000041.29,15000041.29
+Action Comedy Crime Mystery,1,15000032.69,15000032.69
+Drama Thriller Crime Romance,1,15000030.67,15000030.67
+Drama History Music,2,15000022.63,15000022.63
+Action Thriller Science Fiction Horror,1,15000021.93,15000021.93
+Mystery Drama Crime Thriller Horror,1,15000019.91,15000019.91
+Crime Thriller Horror Drama,1,15000019.76,15000019.76
+Drama History Crime Thriller Action,1,15000017.5,15000017.5
+Drama Family Romance,2,15000015.76,15000015.76
+Comedy Crime Drama Romance Thriller,2,15000012.84,15000012.84
+Comedy Drama Romance Fantasy Music,1,15000012.19,15000012.19
+Adventure Crime Drama Mystery Western,1,15000012.16,15000012.16
+Comedy Drama War,3,15000010.94,13000018.36
+Action Adventure Drama Horror Science Fiction,1,15000009.48,15000009.48
+Mystery Horror Science Fiction,1,15000009.38,15000009.38
+Action Drama Crime Thriller,2,15000008.35,15000008.35
+Drama Comedy War Crime Thriller,1,15000006.33,15000006.33
+Action Comedy Drama History,1,15000001.83,15000001.83
+Horror Action Thriller Science Fiction,4,14875046.29,14750080.92
+Drama Action Thriller,8,14875003.88,4000003.34
+Thriller,23,14869576.74,4000024.16
+Fantasy Horror,2,14750008.9,14750008.9
+Romance Fantasy Drama Comedy,1,14600052.74,14600052.74
+Drama Comedy Romance,35,14544297.23,11000007.72
+Drama Thriller,62,14455335.9,7600016.42
+Science Fiction Drama Thriller,3,14335727.29,15000064.5
+Thriller Science Fiction Drama,2,14150041.74,14150041.74
+Horror Comedy Fantasy,4,14150029.52,11500022.61
+Drama Music,24,14058344.95,12000021.62
+History Drama Thriller War,1,14000145.36,14000145.36
+Crime Horror Mystery,1,14000046.0,14000046.0
+Action Drama History War Adventure,1,14000026.97,14000026.97
+Mystery Thriller,8,14000023.47,10500035.63
+Thriller Mystery Adventure,1,14000020.79,14000020.79
+Horror Thriller Mystery Fantasy,1,14000014.73,14000014.73
+Comedy Horror Romance,1,14000006.77,14000006.77
+Adventure Drama Romance,3,14000004.73,2000001.87
+Adventure Mystery Thriller,1,14000000.31,14000000.31
+Comedy Drama Family Romance,5,13800011.23,9000003.27
+Fantasy Action Thriller,3,13733379.69,15000044.69
+Drama Romance Crime Mystery,1,13500030.06,13500030.06
+Western Drama,2,13500015.83,13500015.83
+Action Adventure Horror Thriller,3,13333343.78,5000017.85
+Drama Romance,164,13216337.31,7500008.78
+Comedy Drama Mystery,3,13166688.28,10000019.26
+Animation Science Fiction,3,13100010.52,9300012.93
+Fantasy Drama Comedy,1,13000027.55,13000027.55
+Family Adventure Science Fiction,1,13000017.37,13000017.37
+Drama Family Romance Music,1,13000009.97,13000009.97
+Crime Action Adventure Drama Western,1,13000009.5,13000009.5
+Adventure Comedy Drama Science Fiction,1,13000006.76,13000006.76
+Comedy Crime Horror Thriller,1,13000006.17,13000006.17
+Drama Crime Music,1,12800022.02,12800022.02
+Comedy Drama Family,14,12607153.67,9500005.15
+Animation Comedy Drama Family,1,12516665.1,12516665.1
+Action Thriller Crime Romance,1,12500035.27,12500035.27
+Action Horror Thriller,4,12500018.51,10000031.9
+Crime Comedy Drama,1,12500006.55,12500006.55
+Thriller Comedy Horror,2,12500004.32,12500004.32
+Horror Thriller Science Fiction,7,12428591.89,10000010.13
+Crime Action Comedy,2,12358499.35,12358499.35
+Comedy Drama,142,12252222.65,6000019.3
+Drama,398,12081758.84,3000003.38
+Romance Comedy Drama,11,12024343.4,6000033.3
+Music Drama Romance Crime,1,12000045.48,12000045.48
+Adventure Action Drama,1,12000022.71,12000022.71
+Fantasy Romance Family Comedy,1,12000016.93,12000016.93
+Fantasy Drama Science Fiction Romance,1,12000012.66,12000012.66
+Drama Horror Comedy,1,12000012.65,12000012.65
+Comedy Horror Thriller Western,1,12000009.16,12000009.16
+Action Adventure Comedy Drama Family,1,12000006.7,12000006.7
+History Action,1,12000004.93,12000004.93
+Science Fiction Comedy Family,1,12000004.58,12000004.58
+Comedy Family Fantasy Science Fiction,1,12000001.08,12000001.08
+Drama Comedy,46,11596207.13,4275005.5
+Comedy Music Romance,6,11524985.9,5770428.5
+Adventure Comedy Romance,2,11343009.57,11343009.57
+Comedy Crime Romance,3,11333353.44,12000040.63
+Drama Mystery Romance,3,11266691.64,12000064.61
+Drama Comedy Crime,4,11250015.56,11000014.3
+Drama Family Music Romance,3,11133361.26,8200037.96
+Comedy Music,18,11101178.63,2880503.16
+Fantasy Horror Comedy,2,11000039.42,11000039.42
+Action Horror,1,11000032.58,11000032.58
+Horror Drama Science Fiction,1,11000027.66,11000027.66
+Adventure Drama Western,2,11000023.26,11000023.26
+Horror Thriller Comedy,1,11000016.86,11000016.86
+War Drama,5,11000013.18,12500034.82
+Action Comedy Documentary,1,11000011.23,11000011.23
+Drama Adventure Romance,1,11000009.71,11000009.71
+Documentary Music Family,2,11000008.33,11000008.33
+Drama Action History Western Romance,1,11000003.65,11000003.65
+Comedy Crime Thriller,7,10714292.48,6000004.15
+Science Fiction Mystery Adventure,1,10500086.2,10500086.2
+Science Fiction Adventure Family Fantasy,1,10500056.11,10500056.11
+Science Fiction Horror Thriller,2,10500045.75,10500045.75
+Drama Action,6,10333347.21,2000004.8
+Music Comedy Romance,2,10219507.16,10219507.16
+Drama Horror,7,10214305.11,8000013.72
+Comedy Drama Crime,2,10000014.73,10000014.73
+Fantasy Comedy Adventure,1,10000014.54,10000014.54
+Comedy Drama Family Music,2,10000014.37,10000014.37
+Music Comedy,2,10000013.08,10000013.08
+Drama Fantasy Horror Science Fiction Thriller,1,10000012.9,10000012.9
+Horror Comedy Science Fiction,1,10000010.42,10000010.42
+Adventure Comedy Drama Romance,2,10000010.17,10000010.17
+Crime Mystery Horror Thriller,1,10000009.53,10000009.53
+Drama Family Music,1,10000008.31,10000008.31
+Science Fiction Animation Comedy Family,1,10000005.7,10000005.7
+Action Comedy Crime Drama Thriller,1,10000005.65,10000005.65
+Action Horror Thriller Science Fiction,1,10000005.1,10000005.1
+Thriller Comedy Crime,1,10000004.18,10000004.18
+Drama Action Comedy Western,1,10000003.75,10000003.75
+Western History,1,10000002.96,10000002.96
+Animation Drama Family Music,1,10000001.37,10000001.37
+War History Drama,1,10000000.07,10000000.07
+Comedy Mystery,2,9500029.24,9500029.24
+Comedy Crime Mystery,2,9500009.67,9500009.67
+Fantasy Horror Thriller,3,9333348.24,3000010.34
+Crime Drama Romance,3,9333338.17,12000003.0
+Horror Thriller Crime,5,9260024.54,10000033.12
+Action Adventure Drama Family,3,9166672.5,7000002.21
+Horror Thriller,88,9161363.42,5000011.76
+Drama Romance War,10,9087215.22,7000026.63
+Adventure Action Romance Science Fiction,1,9000012.27,9000012.27
+War Drama History Action Romance,1,9000004.64,9000004.64
+Action Science Fiction Comedy,1,9000003.81,9000003.81
+Family Action Adventure,2,9000003.1,9000003.1
+Horror Comedy,13,8869243.15,4000049.12
+Animation Science Fiction Thriller,1,8700026.09,8700026.09
+Adventure Drama Action Romance,2,8500033.4,8500033.4
+Romance,5,8340022.43,6000067.61
+Crime Drama,33,8112454.92,3000002.5
+Horror,64,8085095.97,4000026.42
+Science Fiction Animation,1,8000039.34,8000039.34
+Comedy Music Romance Drama,1,8000035.74,8000035.74
+Animation Comedy Drama Romance,1,8000021.02,8000021.02
+Adventure Animation Comedy Drama,1,8000013.94,8000013.94
+Drama Adventure History,1,8000009.55,8000009.55
+Comedy Thriller Music Crime Mystery,1,8000008.2,8000008.2
+Thriller Drama Horror,2,8000007.31,8000007.31
+Romance Comedy Drama Horror,1,8000005.24,8000005.24
+Comedy Thriller Action Drama,1,8000003.65,8000003.65
+Comedy Animation,1,8000000.72,8000000.72
+Horror Mystery Science Fiction,5,7990421.82,5952018.12
+Drama Romance Science Fiction,2,7975015.58,7975015.58
+Drama Action Comedy,2,7665605.77,7665605.77
+Thriller Action Crime Drama,2,7500020.07,7500020.07
+Crime Action Comedy Thriller,1,7500017.32,7500017.32
+Drama Fantasy Horror Thriller,2,7500012.61,7500012.61
+Drama Romance Science Fiction Thriller,1,7500008.86,7500008.86
+Comedy Drama Thriller,7,7441433.76,5.9
+Horror Thriller Mystery,8,7437516.83,3250021.16
+Crime Drama Horror Thriller,3,7433349.97,2000009.69
+Thriller Crime Drama Action,1,7300016.83,7300016.83
+Comedy Horror,18,7077798.55,2650017.21
+Horror Thriller Fantasy,2,7025006.66,7025006.66
+Western,18,7018008.73,2400008.55
+Horror Thriller Adventure,1,7000050.15,7000050.15
+Drama Comedy Music Romance,1,7000012.15,7000012.15
+Adventure Comedy Fantasy Horror,1,7000009.89,7000009.89
+Crime Thriller Comedy,1,7000008.21,7000008.21
+Action Adventure Comedy Crime Drama,1,7000006.87,7000006.87
+Animation Fantasy,1,7000005.34,7000005.34
+Animation Family Foreign,1,7000000.25,7000000.25
+Drama War Mystery,1,6800021.29,6800021.29
+Action Adventure Drama War,3,6733343.76,1200002.97
+Comedy Crime Drama,12,6705652.57,5250020.59
+Drama Family,19,6694743.85,8.77
+Crime Comedy Thriller,1,6500011.14,6500011.14
+Crime Drama History War,1,6500007.03,6500007.03
+Action Drama Thriller Adventure,1,6500002.07,6500002.07
+Action Adventure Comedy Crime,3,6466673.53,9400014.56
+Adventure Western,1,6244101.97,6244101.97
+Mystery Horror,3,6166690.88,3500050.32
+Drama War Action,1,6000049.8,6000049.8
+History Drama Western Crime,1,6000024.5,6000024.5
+Science Fiction Action,1,6000024.35,6000024.35
+Thriller Adventure Drama Crime,1,6000012.43,6000012.43
+Action Thriller War,2,6000011.55,6000011.55
+Romance Crime Drama,2,6000003.58,6000003.58
+Comedy Drama Music,6,5966680.45,5000012.47
+Adventure Family,5,5944728.2,1493621.49
+Crime Drama Romance Thriller,3,5833345.58,4500015.36
+Thriller Romance,3,5666677.81,6.78
+Drama Comedy Music,3,5666676.46,5000020.43
+Drama Action Comedy Crime,3,5500013.49,3500008.45
+Fantasy Animation Science Fiction Family,1,5500003.74,5500003.74
+Romance Drama Comedy,6,5310007.01,1430009.27
+Comedy Horror Science Fiction,3,5166673.27,1.68
+Science Fiction Drama Fantasy Romance,1,5100005.93,5100005.93
+Science Fiction Drama,5,5050033.52,250000.13
+Horror Crime Thriller,1,5000030.0,5000030.0
+Family Fantasy Science Fiction Adventure Comedy,1,5000014.78,5000014.78
+Documentary Comedy,1,5000014.75,5000014.75
+Comedy Fantasy Horror Thriller,1,5000008.62,5000008.62
+Action Crime Drama Romance Thriller,1,5000008.45,5000008.45
+Action Adventure War Thriller,1,5000005.35,5000005.35
+Comedy Crime Mystery Thriller,1,5000002.73,5000002.73
+Drama History Romance War,1,5000000.84,5000000.84
+Drama Action Crime,6,4921675.63,3750013.51
+Crime Horror Thriller,3,4816671.58,6000003.89
+Thriller Action Drama History,1,4500002.55,4500002.55
+Thriller Mystery Science Fiction,2,4400006.97,4400006.97
+Action Drama Horror Crime Thriller,1,4300005.64,4300005.64
+Comedy Drama Family Music TV Movie,1,4200016.54,4200016.54
+Horror Science Fiction,10,4181207.05,2375011.24
+Drama Family Foreign,2,4125001.79,4125001.79
+Adventure Drama History Thriller War,1,4000035.06,4000035.06
+Drama Documentary,1,4000012.78,4000012.78
+Horror Action Thriller,1,4000012.06,4000012.06
+Comedy Crime Thriller Romance,1,4000006.09,4000006.09
+Drama Comedy Romance Family,2,4000004.85,4000004.85
+Comedy Romance TV Movie,1,4000001.92,4000001.92
+Thriller Horror,16,3875635.31,530006.78
+War Western,1,3800003.49,3800003.49
+Action Comedy Music Romance Western,1,3768786.73,3768786.73
+Horror Drama Thriller,5,3760023.67,29.07
+Action Comedy Western,1,3716948.68,3716948.68
+Romance Crime Drama Thriller,1,3705546.84,3705546.84
+Action Animation,1,3500025.89,3500025.89
+Action Horror Science Fiction Thriller,2,3500017.43,3500017.43
+Mystery Drama Adventure,1,3500005.04,3500005.04
+Action Adventure Drama Fantasy,1,3500004.3,3500004.3
+Family Drama Action Western Romance,1,3500003.66,3500003.66
+Action Drama Thriller Crime Mystery,1,3500002.94,3500002.94
+Documentary Music,7,3285732.58,100.39
+Horror Drama Mystery,1,3200026.18,3200026.18
+Romance Science Fiction,1,3100007.45,3100007.45
+Drama Thriller Mystery Action,1,3000056.76,3000056.76
+Adventure Science Fiction Mystery,1,3000024.39,3000024.39
+Action Comedy Thriller Crime,2,3000014.64,3000014.64
+Thriller Mystery Drama Horror,1,3000003.08,3000003.08
+Comedy Documentary Music,1,3000001.7,3000001.7
+Romance Science Fiction Horror Action Crime,1,2700010.48,2700010.48
+Documentary Family,3,2666676.34,10.71
+Western Comedy,1,2600022.79,2600022.79
+Science Fiction Comedy Drama Crime,1,2500023.42,2500023.42
+Comedy Action Drama,1,2500012.2,2500012.2
+Crime,1,2500001.76,2500001.76
+Science Fiction Horror,1,2400011.75,2400011.75
+Romance Adventure Drama,2,2250013.35,2250013.35
+Drama Foreign History,2,2250000.05,2250000.05
+Crime Drama Mystery Romance,1,2000025.89,2000025.89
+Drama Animation War,1,2000014.08,2000014.08
+Crime Drama Thriller Action,1,2000013.0,2000013.0
+Comedy Romance Science Fiction,1,2000010.66,2000010.66
+Crime Drama Music,3,2000008.92,2.71
+Comedy Science Fiction Romance Horror,1,2000007.5,2000007.5
+Thriller Mystery Horror Drama,1,2000002.0,2000002.0
+Music Romance,3,2000001.45,2300001.61
+Drama Comedy War,1,1800042.0,1800042.0
+Documentary,68,1697635.87,5.29
+War Drama Romance,1,1650006.92,1650006.92
+Drama Family Fantasy,2,1590022.07,1590022.07
+Comedy Crime Science Fiction Thriller,1,1500011.35,1500011.35
+Comedy Family Drama,2,1500005.98,1500005.98
+Drama Mystery Horror Thriller,1,1500002.82,1500002.82
+Family Adventure Comedy Science Fiction Crime,1,1377809.82,1377809.82
+Drama Action Romance,3,1333337.7,5.35
+Horror Mystery Crime,1,1200063.66,1200063.66
+Comedy Mystery Thriller,1,1200006.92,1200006.92
+Fantasy Science Fiction Horror,1,1100007.72,1100007.72
+TV Movie Horror,1,1000020.47,1000020.47
+Comedy Horror Thriller Mystery Fantasy,1,1000009.95,1000009.95
+Adventure Horror Action Science Fiction,1,1000003.32,1000003.32
+Adventure Comedy History Romance,1,1000002.83,1000002.83
+History Documentary,2,1000002.29,1000002.29
+Drama Adventure Documentary,1,1000001.88,1000001.88
+Drama Action Western Music Romance,1,1000001.44,1000001.44
+Drama Fantasy Science Fiction,1,1000001.26,1000001.26
+Science Fiction Drama Music,1,1000000.97,1000000.97
+Romance Drama Crime,1,1000000.34,1000000.34
+Animation Drama Family,1,858047.65,858047.65
+Comedy Romance Science Fiction Drama,1,750025.19,750025.19
+History Documentary Music,1,600003.41,600003.41
+Comedy Drama Fantasy Horror Mystery,1,500009.11,500009.11
+Action Adventure Drama History War,2,390007.79,390007.79
+Science Fiction Family,1,350000.25,350000.25
+Comedy Horror Thriller,1,300002.73,300002.73
+Drama Foreign,5,280000.42,0.17
+Foreign Documentary,1,225000.13,225000.13
+Adventure Horror Science Fiction,1,210002.04,210002.04
+Adventure Comedy Fantasy,2,200040.35,200040.35
+Drama Foreign Romance,5,200001.45,2.13
+Documentary Drama,3,183406.58,219.06
+Documentary History,1,160003.28,160003.28
+Mystery Horror Thriller,1,70006.33,70006.33
+Documentary Comedy Drama,1,65010.4,65010.4
+Mystery Drama Thriller,2,30015.33,30015.33
+Crime Horror Mystery Thriller,1,20000.21,20000.21
+Horror Comedy Crime,1,12004.55,12004.55
+Drama Fantasy Horror Science Fiction,1,10020.4,10020.4
+Horror Fantasy,1,651.35,651.35
+Drama Comedy Animation,1,250.29,250.29
+Romance Comedy Music,2,126.1,126.1
+Action Drama Fantasy,1,119.95,119.95
+Comedy Drama Science Fiction,1,74.82,74.82
+Thriller Action Comedy Crime,1,37.67,37.67
+Horror Drama Mystery Thriller,1,25.88,25.88
+Action Comedy Crime Mystery Family,1,25.45,25.45
+Drama Science Fiction Adventure Mystery,1,24.13,24.13
+Adventure Horror,1,23.41,23.41
+Mystery Fantasy Adventure Comedy,1,22.64,22.64
+Fantasy Comedy Drama,1,21.62,21.62
+Thriller Action Comedy Science Fiction,1,21.55,21.55
+Fantasy Drama Action Comedy Crime,1,20.25,20.25
+Drama Mystery Thriller Crime Romance,1,20.09,20.09
+Drama Animation Family Comedy,1,19.84,19.84
+Science Fiction Thriller Horror,1,18.76,18.76
+Action Comedy Horror Thriller,1,17.83,17.83
+Drama Horror Crime,1,16.75,16.75
+Comedy Family Fantasy Drama,1,15.09,15.09
+Romance Thriller Western,1,14.94,14.94
+Adventure Crime Drama Thriller,1,14.64,14.64
+Romance Western,1,14.57,14.57
+Thriller Documentary Crime History,1,14.33,14.33
+Documentary Action Adventure,1,14.05,14.05
+Comedy Drama Family Fantasy Science Fiction,1,12.37,12.37
+Family Comedy Drama,1,12.34,12.34
+Drama Fantasy Horror Romance,1,12.3,12.3
+Comedy Fantasy Romance Science Fiction,1,11.94,11.94
+Adventure Drama Music Romance,1,11.87,11.87
+Thriller Action Horror Science Fiction Crime,1,11.86,11.86
+Romance Action Adventure Western Drama,1,11.36,11.36
+Comedy Fantasy Family,2,11.18,11.18
+Comedy Fantasy Thriller,1,10.64,10.64
+Horror Comedy Thriller,3,10.31,10.32
+Comedy Adventure Crime,1,10.29,10.29
+Thriller Adventure Fantasy,1,9.98,9.98
+Science Fiction Comedy Thriller Horror,1,9.45,9.45
+Comedy Crime Mystery Romance Thriller,1,9.32,9.32
+Fantasy Comedy Science Fiction Romance,1,9.17,9.17
+Fantasy Comedy Science Fiction,1,8.89,8.89
+Animation Family Comedy TV Movie,1,8.7,8.7
+Animation Family Fantasy,2,8.67,8.67
+Horror Comedy Crime Thriller,1,8.4,8.4
+Action Adventure Thriller Drama,1,8.05,8.05
+Music Comedy Drama Romance,1,7.67,7.67
+Action Comedy Music,1,7.33,7.33
+Thriller Mystery Crime Drama,1,7.25,7.25
+Comedy Drama History Romance,1,7.25,7.25
+Drama Horror Romance,2,7.2,7.2
+Comedy Drama Foreign Romance,1,7.05,7.05
+Thriller Drama Horror Fantasy,1,6.81,6.81
+Music Drama Family,1,6.78,6.78
+Science Fiction Action Comedy Horror,1,6.67,6.67
+Comedy Music Mystery Crime,1,6.34,6.34
+Science Fiction Drama Mystery,1,6.19,6.19
+History Drama War Action,1,6.12,6.12
+Fantasy Family,1,5.99,5.99
+Music Comedy Drama,2,5.95,5.95
+Horror Comedy Music Science Fiction,1,5.9,5.9
+Adventure Comedy Animation,1,5.79,5.79
+Action Comedy Horror,2,5.74,5.74
+Horror Drama Thriller Science Fiction,1,5.32,5.32
+Adventure Action Western,1,5.22,5.22
+Adventure Drama Action Family,1,5.1,5.1
+Action Adventure Crime Family Mystery,1,5.03,5.03
+Romance Drama Family,1,4.98,4.98
+Documentary Drama History,1,4.89,4.89
+Comedy Documentary,6,4.88,3.73
+Crime Horror,2,4.86,4.86
+Drama History Family Romance,1,4.49,4.49
+Thriller Comedy Romance,1,4.48,4.48
+Romance Drama Comedy Music,1,4.32,4.32
+Thriller Mystery Drama Crime,1,4.29,4.29
+Action History Drama,1,4.13,4.13
+Fantasy Drama Science Fiction Romance Family,1,4.12,4.12
+Mystery Thriller Horror,1,3.89,3.89
+Fantasy Drama Action Thriller Romance,1,3.87,3.87
+Thriller Drama Crime Romance,1,3.71,3.71
+Action Drama Family Thriller,1,3.64,3.64
+Comedy Action Science Fiction Thriller,1,3.42,3.42
+Mystery Drama Horror,1,3.3,3.3
+Drama Comedy Horror,1,3.3,3.3
+Horror Drama Thriller Crime,1,3.28,3.28
+Crime Action,2,3.2,3.2
+Mystery Drama Crime Thriller,1,3.07,3.07
+Drama Thriller Romance,2,2.88,2.88
+Adventure Family Romance,1,2.65,2.65
+Adventure Action Comedy Family,1,2.65,2.65
+Comedy Crime Drama Romance,1,2.6,2.6
+Adventure Comedy Horror,1,2.45,2.45
+Drama Romance War History,1,2.41,2.41
+Adventure Drama Action History,1,2.13,2.13
+Thriller Horror Science Fiction,1,2.12,2.12
+Comedy Thriller Crime Romance,1,2.09,2.09
+Crime Comedy Drama Adventure,1,2.0,2.0
+Fantasy Drama Science Fiction,1,1.98,1.98
+Animation Drama Family Science Fiction,1,1.92,1.92
+Adventure Drama Action Comedy Romance,1,1.9,1.9
+Action Adventure Animation Fantasy Science Fiction,1,1.88,1.88
+Drama Comedy History Music,1,1.81,1.81
+Adventure Animation Comedy Science Fiction Family,1,1.8,1.8
+Comedy Horror Action,1,1.79,1.79
+Action Adventure Animation Comedy Science Fiction,1,1.78,1.78
+Family Adventure Animation,1,1.68,1.68
+Fantasy Adventure,1,1.63,1.63
+Comedy Drama Romance TV Movie,1,1.44,1.44
+Adventure Crime Thriller,1,1.38,1.38
+Science Fiction Comedy,1,1.33,1.33
+Mystery Horror History,1,1.3,1.3
+Mystery Drama Thriller Horror,1,1.27,1.27
+Drama Comedy Foreign,2,1.23,1.23
+Animation Comedy Drama,1,1.17,1.17
+Comedy Drama Mystery Thriller,1,1.16,1.16
+TV Movie Action Drama Family,1,1.13,1.13
+Comedy Drama Fantasy Romance Science Fiction,1,1.08,1.08
+Action Adventure History Western,1,1.0,1.0
+Action Crime Comedy Thriller,1,0.96,0.96
+Drama Romance Foreign,1,0.93,0.93
+Fantasy Family Action,1,0.91,0.91
+Western Action Drama History,1,0.91,0.91
+Drama Action Crime Foreign,2,0.9,0.9
+Family,7,0.88,0.29
+Drama Family Comedy,1,0.87,0.87
+Drama Foreign History War,1,0.84,0.84
+Drama Comedy Thriller Music Romance,1,0.82,0.82
+TV Movie Romance Drama,1,0.81,0.81
+Action Crime Drama Romance,1,0.75,0.75
+Adventure Drama Foreign,1,0.75,0.75
+Drama Action Thriller Crime Foreign,1,0.7,0.7
+Music Horror,1,0.67,0.67
+Family Comedy Romance,1,0.55,0.55
+Thriller Drama Science Fiction,2,0.55,0.55
+Comedy Foreign,1,0.5,0.5
+Comedy Drama Foreign,1,0.49,0.49
+Horror Documentary Mystery,1,0.45,0.45
+Documentary Foreign,1,0.43,0.43
+Drama Romance Family,1,0.43,0.43
+Action Adventure Comedy Drama Foreign,1,0.41,0.41
+Comedy Music Family,1,0.31,0.31
+Comedy Romance Foreign,1,0.26,0.26
+Horror Science Fiction Action,1,0.25,0.25
+Romance Action,1,0.25,0.25
+Romance Thriller,1,0.22,0.22
+Comedy Fantasy Music,1,0.21,0.21
+Drama Music Family,1,0.18,0.18
+Action Comedy Foreign,1,0.18,0.18
+Thriller Horror Comedy,1,0.17,0.17
+Horror Drama,1,0.16,0.16
+Action Comedy Drama Western,1,0.14,0.14
+Drama Comedy Romance Foreign,1,0.12,0.12
+TV Movie Crime Drama Thriller,1,0.1,0.1
+Comedy Crime Family,1,0.08,0.08
+Thriller Comedy Mystery,1,0.07,0.07
+Drama Thriller Crime Foreign,1,0.02,0.02
+Foreign Thriller,1,0.02,0.02
+Action Comedy Romance Science Fiction Thriller,1,0.0,0.0
