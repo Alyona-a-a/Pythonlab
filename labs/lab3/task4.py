@@ -2,12 +2,10 @@ from pathlib import Path
 import pandas as pd
 import plotly.express as px
 
-
 base_dir = Path(__file__).resolve().parent
 data_path = base_dir / "movies.csv"
 out_dir = base_dir / "output"
 out_dir.mkdir(exist_ok=True)
-
 
 df = pd.read_csv(data_path)
 
@@ -21,24 +19,24 @@ print(df.info())
 print("\nОписательная статистика:")
 print(df.describe())
 
-
 print("\nКоличество пропусков до очистки:")
 print(df.isna().sum())
 
 num_cols = df.select_dtypes(include="number").columns.tolist()
-cat_cols = df.select_dtypes(include="object").columns.tolist()
+cat_cols = df.select_dtypes(include=["object", "string"]).columns.tolist()
 
 for col in num_cols:
     med = df[col].median()
-    df[col] = df[col].fillna(med)
+    if pd.notna(med):
+        df[col] = df[col].fillna(med)
 
 for col in cat_cols:
-    mode_val = df[col].mode()[0]
-    df[col] = df[col].fillna(mode_val)
+    mode_vals = df[col].mode(dropna=True)
+    if not mode_vals.empty:
+        df[col] = df[col].fillna(mode_vals.iloc[0])
 
 print("\nКоличество пропусков после очистки:")
 print(df.isna().sum().sum())
-
 
 rows_before = len(df)
 df = df.drop_duplicates()
@@ -48,54 +46,42 @@ rows_after = len(df)
 print("\nСтрок до удаления дубликатов:", rows_before)
 print("Строк после удаления дубликатов:", rows_after)
 
-
 skip_num = {"index", "id", "Unnamed: 0"}
-good_num = []
-for col in num_cols:
-    if col not in skip_num:
-        good_num.append(col)
+good_num = [col for col in num_cols if col not in skip_num]
 
 if len(good_num) >= 2:
-    col_a = good_num[0]
-    col_b = good_num[1]
+    col_a, col_b = good_num[0], good_num[1]
 else:
-    col_a = num_cols[0]
-    col_b = num_cols[1]
+    col_a, col_b = num_cols[0], num_cols[1]
 
 skip_cat = {"homepage", "url", "poster_path", "backdrop_path", "overview", "tagline"}
-good_cat = []
-for col in cat_cols:
-    if col not in skip_cat:
-        good_cat.append(col)
+good_cat = [col for col in cat_cols if col not in skip_cat]
 
 if len(good_cat) >= 2:
-    cat_main = good_cat[0]
-    cat_sub = good_cat[1]
+    cat_main, cat_sub = good_cat[0], good_cat[1]
 else:
-    cat_main = cat_cols[0]
-    cat_sub = cat_cols[1]
+    cat_main, cat_sub = cat_cols[0], cat_cols[1]
 
 df["sum_metric"] = df[col_a] + df[col_b]
 print("\nСоздан новый столбец sum_metric =", col_a, "+", col_b)
 
-
-corr_cols = good_num[:5]
-corr = df[corr_cols].corr()
-corr = corr.round(3)
+corr_cols = good_num[:5] if good_num else num_cols[:5]
+corr = df[corr_cols].corr().round(3)
 
 print("\nМатрица корреляции:")
 print(corr)
 corr.to_csv(out_dir / "correlation_matrix.csv")
 
-
-grouped = df.groupby(cat_main)["sum_metric"].agg(["count", "mean", "median"])
-grouped = grouped.round(2)
-grouped = grouped.sort_values("mean", ascending=False)
+grouped = (
+    df.groupby(cat_main)["sum_metric"]
+    .agg(["count", "mean", "median"])
+    .round(2)
+    .sort_values("mean", ascending=False)
+)
 
 print("\nГруппировка по", cat_main)
 print(grouped)
 grouped.to_csv(out_dir / "group_stats.csv")
-
 
 top_main = df[cat_main].value_counts().head(5).index.tolist()
 top_sub = df[cat_sub].value_counts().head(4).index.tolist()
@@ -111,13 +97,11 @@ pivot = pd.pivot_table(
     values="sum_metric",
     aggfunc="mean",
     fill_value=0,
-)
-pivot = pivot.round(2)
+).round(2)
 
 print("\nСводная таблица:")
 print(pivot)
 pivot.to_csv(out_dir / "pivot_table.csv")
-
 
 median_a = df[col_a].median()
 filtered = df[df[col_a] > median_a]
@@ -130,12 +114,10 @@ top5.to_csv(out_dir / "top5_filtered.csv", index=False)
 
 df.to_csv(out_dir / "dataset_clean.csv", index=False)
 
-
 margin_box = dict(l=150, r=60, t=80, b=150)
 
 bar_series = pivot.mean(axis=1).round(2)
-bar_df = bar_series.reset_index(name="mean_value")
-bar_df = bar_df.sort_values("mean_value", ascending=False)
+bar_df = bar_series.reset_index(name="mean_value").sort_values("mean_value", ascending=False)
 
 fig1 = px.bar(
     bar_df,
